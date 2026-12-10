@@ -1,0 +1,9 @@
+streamlit>=1.35,<2
+pandas>=2.0,<3
+plotly>=5.18,<7
+scikit-learn>=1.4
+matplotlib
+seaborn
+joblib
+shap
+scipy
